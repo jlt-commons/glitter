@@ -58,13 +58,13 @@
  ;; shim instead. Not a coordinate-naming inconsistency to "fix."
  :deps {weavejester/hiccup
         {:git/url "https://github.com/weavejester/hiccup"
-         :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
+         :git/tag "2.0.0" :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time"
-         :git/sha "e8940a9dd19391fedc85149f74f91d6850940ada"}
+         :git/tag "v0.0.20" :git/sha "e8940a9dd19391fedc85149f74f91d6850940ada"}
         org.clojure/tools.logging
         {:git/url "https://github.com/jolt-lang/logging"
-         :git/sha "35b73131991336d6d008078016f2f87497fa713d"}
+         :git/tag "v0.0.3" :git/sha "35b73131991336d6d008078016f2f87497fa713d"}
 
         ;; Pinned now that both are pushed (was :local/root while local-only
         ;; per the extraction plan). Mirrors how glitter-uikit/glitter-gl
