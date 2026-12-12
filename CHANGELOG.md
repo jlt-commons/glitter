@@ -5,14 +5,21 @@ Notable changes to glitter, newest first. The format follows
 one bullet per user-visible change, written as what a reader would notice
 rather than what a commit did.
 
-Nothing has been released yet, so there is a single `Unreleased` section. It
-covers the project from its first commit (2026-08-05) to now, grouped by
-theme rather than dated per change, since the whole thing is one continuous
-first pass.
+v0.1.0 is the first release. Its section covers the project from its first
+commit (2026-08-05), grouped by theme rather than dated per change, since the
+whole thing was one continuous first pass.
 
 ## Unreleased
 
+## v0.1.0 - 2026-12-13
+
 ### Dependencies
+
+- **Every git dependency is pinned by tag as well as sha**: glitter-core
+  v0.1.1, nexus-jolt v0.1.0, `jolt-lang/time` v0.0.21, hiccup 2.0.0 and
+  `jolt-lang/logging` v0.0.3. glitter-core v0.1.1 names the handler and the
+  event when no dispatch function is registered, and says to call
+  `glitter.core/set-dispatch!` before mounting.
 
 - **Extracted the natives-free reconciler into `glitter-core`, and the
   glitter-agnostic `glitter.nexus`/`glitter.nexus.registry` into a
@@ -117,7 +124,7 @@ first pass.
   A correct local date also needs jolt v0.7.24 or newer, which carries
   [#712](https://github.com/jolt-lang/jolt/pull/712) (the `TZ` leak) and
   [#716](https://github.com/jolt-lang/jolt/pull/716) (~1.15ms → ~13.6us).
-  `deps.edn` now pins time v0.0.18 and declares a floor of 0.8.24.
+  `deps.edn` now pins time v0.0.21 and declares a floor of 0.8.24.
 - **Four widget galleries** (`bb gallery-inputs` / `gallery-layout` /
   `gallery-display` / `gallery-chrome`): runnable reference pages that
   between them use all 43 widget tags. Each is a real `state -> hiccup` view
@@ -166,7 +173,7 @@ first pass.
   [jolt#804](https://github.com/jolt-lang/jolt/pull/804), and a runtime below a
   declared floor refuses to load rather than run. 0.8.24 is the floor because
   jolt-lang/time v0.0.16 and later need it and declare none themselves. CI
-  pins 0.8.24.
+  runs on 0.8.34.
 - **Jolt's `jolt.ffi` arena release ([#802](https://github.com/jolt-lang/jolt/pull/802))
   does not affect glitter.** That release moved `ffi/write`'s value ahead of
   its offset and flipped a fixed array descriptor to
@@ -176,7 +183,7 @@ first pass.
   `free-callable` bookkeeping stand unchanged. The unit suite and all 27
   smokes passed on `v0.7.29-25-gd4e92a43` and `v0.8.0-45-g5e0e7a96`.
 - **`jolt-lang/time` moved past `v0.0.7` to pick up its `:jolt/provides`
-  declaration** (now pinned at v0.0.18). jolt
+  declaration** (now pinned at v0.0.21). jolt
   [#813](https://github.com/jolt-lang/jolt/pull/813) (RFC 0014) moved the
   host-class provider table out of the runtime: a library declares the JDK
   classes it implements in its own `deps.edn`, and a class nobody claims fails
