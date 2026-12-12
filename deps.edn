@@ -61,7 +61,7 @@
          :git/tag "2.0.0" :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time"
-         :git/tag "v0.0.20" :git/sha "e8940a9dd19391fedc85149f74f91d6850940ada"}
+         :git/tag "v0.0.21" :git/sha "f5f94685c510076594c17f39b8c51d652b0837d8"}
         org.clojure/tools.logging
         {:git/url "https://github.com/jolt-lang/logging"
          :git/tag "v0.0.3" :git/sha "35b73131991336d6d008078016f2f87497fa713d"}
@@ -74,7 +74,7 @@
         ;; pins, all in CI and bb.edn, so there is nothing to bump for.
         io.github.jlt-commons/glitter-core
         {:git/url "https://github.com/jlt-commons/glitter-core"
-         :git/tag "v0.1.0" :git/sha "4fba1ddb069be798adc1ef0c028e6e21a21ec9f3"}
+         :git/tag "v0.1.1" :git/sha "2c96fb195897701e262e5ebce734162b0c8388be"}
         io.github.jlt-commons/nexus-jolt
         {:git/url "https://github.com/jlt-commons/nexus-jolt"
          :git/tag "v0.1.0" :git/sha "18363987bed79f3ec98aaaf6c274cb01dfff88e7"}}
