@@ -61,7 +61,7 @@
          :git/tag "2.0.0" :git/sha "b6b12097ba973141fe87c1b4d6a27ddcce5d5929"}
         io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time"
-         :git/tag "v0.0.25" :git/sha "126d9b9dcc2fad104f83d11a445585b28c58be0d"}
+         :git/tag "v0.1.2" :git/sha "ee6a3d33b74c7aef96ec096c254e5427a8a624c8"}
         org.clojure/tools.logging
         {:git/url "https://github.com/jolt-lang/logging"
          :git/tag "v0.0.3" :git/sha "35b73131991336d6d008078016f2f87497fa713d"}
